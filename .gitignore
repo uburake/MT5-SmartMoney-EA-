@@ -1,0 +1,69 @@
+# Compiled files
+*.ex5
+*.ex4
+*.compiled
+
+# MT5 Backtest results
+*.fxt
+*.hst
+*.csv
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+.explorer
+
+# Data folders
+Data/
+logs/
+backtests/
+results/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Node modules (if using JS tools)
+node_modules/
+package-lock.json
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Lock files
+*.lock
+yarn.lock
+
+# Build files
+build/
+dist/
+*.so
+*.o
+*.a
+
+# Logs
+*.log
+logs/*
+
+# Keep include files
+!Include/
+!Include/**
